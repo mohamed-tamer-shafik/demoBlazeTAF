@@ -7,7 +7,7 @@
 ## Repository Information
 
 - **Owner:** [mohamed-tamer-shafik](https://github.com/mohamed-tamer-shafik)
-- **Repository URL:** [DemoBlaze-test](https://github.com/mohamed-tamer-shafik)
+- **Repository URL:** [DemoBlaze-test](https://github.com/mohamed-tamer-shafik/demoBlazeTAF)
 - **Primary Language:** Java
 
 ## 🚀 Features  
