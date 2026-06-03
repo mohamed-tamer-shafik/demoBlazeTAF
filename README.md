@@ -6,8 +6,8 @@
 
 ## Repository Information
 
-- **Owner:** [mohanadgit](https://github.com/mohanadgit)
-- **Repository URL:** [DemoBlaze-test](https://github.com/mohanadgit/DemoBlazeTAF)
+- **Owner:** [mohamed-tamer-shafik](https://github.com/mohamed-tamer-shafik)
+- **Repository URL:** [DemoBlaze-test](https://github.com/mohamed-tamer-shafik)
 - **Primary Language:** Java
 
 ## 🚀 Features  
@@ -209,9 +209,9 @@ This project is licensed under the MIT License.
 
 ## Contact
 
-For questions or support, feel free to reach out to Mohanad Ahmed:
-Email: [mohandkodsh515@gmail.com]
-GitHub: [mohanadgit](https://github.com/mohanadgit)
+For questions or support, feel free to reach out to Mohamed Tamer:
+Email: [mohtamer791@gmail.com]
+GitHub: [mohamed-tamer-shafik](https://github.com/mohanadgit)
 
 
 
